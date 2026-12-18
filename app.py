@@ -11,7 +11,7 @@ st.set_page_config(
     page_icon="📝"
 )
 
-st.title("AI Text Content Summarizer")
+st.title("AI Text Summarizer")
 st.write("Upload a TXT file or enter text to generate a summary.")
 
 api_key = os.getenv("GROQ_API_KEY")
